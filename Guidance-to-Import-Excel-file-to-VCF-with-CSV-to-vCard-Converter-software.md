@@ -6,7 +6,7 @@ CSV stands for Comma Separated Value. CSV is a file format used to store data in
 VCF is a standard file format used to store contacts. This file format is applicable to open on all platforms like Android, Mac OS, Windows, Tablets and many more. 
 If you have saved contacts in CSV format and you want to view the contacts to your smartphone. With CSV file format, you won’t be able to open the contacts to your smartphone, so you need to convert CSV to vCard. 
 
-**Solution - CSV to vCard Converter software **
+**Solution - CSV to vCard Converter software**
 
 [CSV to vCard Converter ](https://www.downloadtopten.com/converter/csv-to-vcard/) is a specially designed software to import Excel file to VCF format. Manually, it is not possible to export ahuge number of contacts from Excel to vCard. Therefore, the software is developed by the developers to resolve the issues of the users and is well equipped with several features.
 
